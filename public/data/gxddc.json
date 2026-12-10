@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T22:23:41.747626+00:00",
-  "lastCheckedAt": "2026-12-09T22:23:41.747626+00:00",
+  "generatedAt": "2026-12-10T10:46:35.482782+00:00",
+  "lastCheckedAt": "2026-12-10T10:46:35.482782+00:00",
   "keywords": [
     "共享单车",
     "共享电单车",
@@ -29,16 +29,7 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42LW1Ncll1U3Z5U29ZUk91WE44TmNicy1XZnhWbG9idk5COElTVThoLVpIcnZVLXgxUTA4VTh4aFVFazEyNlhMRm9R?oc=5",
       "publishedAt": "Wed, 09 Dec 2026 02:48:51 GMT",
       "discoveredAt": "2026-12-09T07:05:40.834866+00:00",
-      "freshnessTier": "fresh"
-    },
-    {
-      "title": "广东湛江一高校共享电单车起火，校方回应：已介入处理并进行整治；运营方：初查与电池质量无关，并排除人为因素 - ThePaper.cn",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34658999",
-      "pubDate": "Wed, 09 Dec 2026 02:41:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01YUZtei1RUUxXdkswT2lvcDVWMDNFUnNiVUJNWUQtaE1wQkpCSEpTcjd3S3FZeHJIRVRBOUVFSHVOLUdQVUhNRzhkUXRQWFlBR0lHNTJxVjdURVVzdml5Sw?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 02:41:00 GMT",
-      "discoveredAt": "2026-12-09T07:05:40.834866+00:00",
-      "freshnessTier": "fresh"
+      "freshnessTier": "recent"
     },
     {
       "title": "规则双标？共享单车禁停区不让用户停车，却堆满企业投放车辆，中国蓝新闻调查→ - ThePaper.cn",
@@ -47,7 +38,7 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWNW5RcjZFb0laZ3Brcnd3LVJ4NHFrUTIzSmh4T2s1eEJETklzYUVGVGRZRHRBenIzZ2VCa041OGdZTnFCRWdZOXlwU2xpR3UwOERzQmp0R1RSQTFvWlNVbQ?oc=5",
       "publishedAt": "Wed, 09 Dec 2026 00:27:00 GMT",
       "discoveredAt": "2026-12-09T07:05:40.834866+00:00",
-      "freshnessTier": "fresh"
+      "freshnessTier": "recent"
     },
     {
       "title": "共享单车服务规范新国标发布 对运营企业提出这些要求 - 新浪新闻_手机新浪网",
@@ -68,6 +59,15 @@
       "freshnessTier": "recent"
     },
     {
+      "title": "大学校园共享电单车起火，运营员：电池没问题，也排除人为 - ThePaper.cn",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34651894",
+      "pubDate": "Tue, 08 Dec 2026 07:16:17 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wVUJhSTZsRVJQeGpaZHZlS2xZMG9QVVhkMzVuU0w5R0VITWdCSXZER3pvWUpwTXZRRDhObmwzNFc2ZDR6SUxOS1lKSEtzaVN1RV8tR0tKZXVodzF5ZjRvVw?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 07:16:17 GMT",
+      "discoveredAt": "2026-12-10T10:46:35.482782+00:00",
+      "freshnessTier": "recent"
+    },
+    {
       "title": "蓝媒热评丨共享单车禁停区莫成“只禁用户区” - 新蓝网",
       "url": "https://www.cztv.com/newsDetail/921978",
       "pubDate": "Tue, 08 Dec 2026 03:17:00 GMT",
@@ -83,7 +83,7 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yQ01Rd2pjTlhOVW52VnlpVU9Md0w5M2FTdXF1UjR5MER0SHpOUUg0RDdsLU1ucEtYTTUtRXZDZG03dnlpeXV6M0RjeVNjSWRJLUE2UHFrbEdSOUdLQXc?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 08:05:39 GMT",
       "discoveredAt": "2026-12-08T00:00:05.741373+00:00",
-      "freshnessTier": "recent"
+      "freshnessTier": "reference"
     },
     {
       "title": "城市观察 | 共享电单车头盔，如何让人愿意戴？ - 京报网",
@@ -92,6 +92,15 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE81MnM4ak9rNmVyV0JRUDJBd2tGV055SFBkMExhWG9nTkNRc1F0Z1BxTFlPa1QtR0xQQjBIc1RidzlORGJGd1AtYlJkSDZyeURiNzI1UDJIVmZfeWd3eGIwcWRUVEluTVRzWU9uREtGdUI2QQ?oc=5",
       "publishedAt": "Sat, 05 Dec 2026 14:52:03 GMT",
       "discoveredAt": "2026-12-05T20:55:09.559889+00:00",
+      "freshnessTier": "reference"
+    },
+    {
+      "title": "换电柜涂鸦呼吁骑手拒接两三元订单 - 茉莉花新闻网",
+      "url": "https://molihua.org/sm-604/",
+      "pubDate": "Sat, 05 Dec 2026 03:08:46 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5oRERZSUYtNzhpblJydVhOSGVkbktYN05tLU9LOEh4aHh3MURFLWl3bWstVVJycTkwR0FnN1ZBaWE?oc=5",
+      "publishedAt": "Sat, 05 Dec 2026 03:08:46 GMT",
+      "discoveredAt": "2026-12-10T10:46:35.482782+00:00",
       "freshnessTier": "reference"
     },
     {
@@ -168,11 +177,20 @@
     },
     {
       "title": "这处商场旁的换电柜站点焕然一新 升级为“换电示范站” - 上观新闻",
-      "url": "https://www.shobserver.com/news/detail?id=1220783",
+      "url": "https://www.jfdaily.com/news/detail?id=1220783",
       "pubDate": "Thu, 26 Nov 2026 13:56:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpbjItM1VCeDRzZTdLMkppQTZEb0pEckwzTW9yTTVqbEYwNW9HQ0ZpY1ZTNGxPSDFoYXZrcG9KUmNEMEtTY0dqUTdnNFp3djRPN1h6TGt3cWQ2bFRQenc?oc=5",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vci1tWWoyY3ZxeHhCZ0NwUWVxcm5YY0M2YXlfWEx1LU9NZnVjM0tLYy1sLWFzeU5Zd083dXlFNWczSnNmWklfX1BzVFV3ZkJfRW9CWmJWNkF3dw?oc=5",
       "publishedAt": "Thu, 26 Nov 2026 13:56:00 GMT",
       "discoveredAt": "2026-12-08T22:19:47.391539+00:00",
+      "freshnessTier": "reference"
+    },
+    {
+      "title": "“随便一扫15元没了”，共享单车比打车还贵？ - 中国新闻周刊",
+      "url": "https://news.inewsweek.cn/finance/2026-11-25/33307.shtml",
+      "pubDate": "Wed, 25 Nov 2026 07:28:49 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sQlBiTnVqMGJDX1AwU0tGOFpHVzR5T1h0TXNCZ1dlZWR5bjhWZVc1NHVxNmljZk8zVXJBQ2VVeHBlYm5LNHdUaGpCUUdOMnVrMjQtS19VNnpTTGQzM3ZYX3ZaUG5TYlU?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 07:28:49 GMT",
+      "discoveredAt": "2026-12-10T10:46:35.482782+00:00",
       "freshnessTier": "reference"
     },
     {
@@ -263,24 +281,6 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yWlI4NFpTSEJTYmcwc1VtcGlWc3hZS2xKa2ZLcmZOUnBHU1lXZzVJSFVoM0MtdGlmN3R3N3o5d2txNDN2NU9wTXd1blYzdk43Y1pBaFU0bV9jZnI2RmkwZmd0amg4Y1U?oc=5",
       "publishedAt": "Tue, 10 Nov 2026 08:00:00 GMT",
       "discoveredAt": "2026-12-09T22:23:41.747626+00:00",
-      "freshnessTier": "reference"
-    },
-    {
-      "title": "徐州上线\"公益+科技+文旅\"文化公益传播 共享电单车搭载免费汉文化科普 - 中国日报网",
-      "url": "https://cn.chinadaily.com.cn/a/202611/05/WS6aebfcb2e4b0e14252fc94df.html",
-      "pubDate": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXaklCRXNZZUVyaDd1SXloeXgzMkdEamE5Q21DRkEySmVZOHQ0c29KYmF0eWVkNmo5eENQUTAwdFppczdRMUxJcVJvRzdDTGJKNThhV25IYnQ2a2xvNTc4VGFMdV9PQjhFc1VTcFB6eENzQ3NDSnk4UlFzOWc?oc=5",
-      "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "discoveredAt": "2026-12-09T22:23:41.747626+00:00",
-      "freshnessTier": "reference"
-    },
-    {
-      "title": "2026年两轮车换电电池资产管理技术蓝皮书 - 电子工程专辑EE Times China",
-      "url": "https://www.eet-china.com/mp/a532633.html",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15ZmIteG5mNHRLbGh3Yk4tRDZGbFZTMTRONGdzVGRpcGVBRGNzdlNYN0w1cTV4WTJ0RUtvT2p5cDhnNGtsOGFoV0trTGwtRDk1cGVF?oc=5",
-      "publishedAt": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "discoveredAt": "2026-12-06T02:16:55.611525+00:00",
       "freshnessTier": "reference"
     },
     {
