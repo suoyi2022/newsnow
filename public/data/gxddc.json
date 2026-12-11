@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T10:46:35.482782+00:00",
-  "lastCheckedAt": "2026-12-10T10:46:35.482782+00:00",
+  "generatedAt": "2026-12-11T04:20:07.887897+00:00",
+  "lastCheckedAt": "2026-12-11T04:20:07.887897+00:00",
   "keywords": [
     "共享单车",
     "共享电单车",
@@ -22,6 +22,15 @@
     "共享单车投诉"
   ],
   "items": [
+    {
+      "title": "共享单车系统的移动建模和预测 - 中国石油大学（华东）",
+      "url": "https://news.upc.edu.cn/xwwcs/info/1438/81429.htm",
+      "pubDate": "Thu, 10 Dec 2026 03:50:37 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wSW14dDY3M3lBbV9XYUFKOFJuZFNWSEVOblkzS3ZmR05zMmlEQl9vY2NGUXJTVFVxZE0wcHBvcDFsQ2FJV3lrbG1jbnNwcUVvUmFRRDEtNEF3dUd5V2c?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 03:50:37 GMT",
+      "discoveredAt": "2026-12-11T04:20:07.887897+00:00",
+      "freshnessTier": "recent"
+    },
     {
       "title": "南昌共享单车新规明年1月4日起施行 乱停乱放、未满年龄骑行都要管 - 凤凰网江西",
       "url": "https://jx.ifeng.com/c/8yhIdqJkwqT",
@@ -74,7 +83,7 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85Z2xicnVWNmdBMFlJN1JtWEhtdmZVcUFIY1pyaUdqd1BXOTcwQWY0cFFHZGlYbF9GQUk3blpIMnVlMXpXeUpKZ3lMYlRPV3M?oc=5",
       "publishedAt": "Tue, 08 Dec 2026 03:17:00 GMT",
       "discoveredAt": "2026-12-08T10:50:13.620514+00:00",
-      "freshnessTier": "recent"
+      "freshnessTier": "reference"
     },
     {
       "title": "太原公交公共自行车公司：以雪为令 清雪保畅 - https://www.zhshbao.com/",
@@ -257,15 +266,6 @@
       "freshnessTier": "reference"
     },
     {
-      "title": "早高峰撒酒疯！一男子往车道抛掷共享单车，已被警方行拘 - ThePaper.cn",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34486429",
-      "pubDate": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zelgxTkp6WTVNWVJrb0cxQm5pRm1WN1ZWWnRpdnBmekV2bjN2R3hFa1RyS1dYM2YtaEYzREM2X3JtUE4zaXl0Y3hsMDhIWTl1UXczUnV1bUR3UFpFVzJSMA?oc=5",
-      "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "discoveredAt": "2026-12-06T02:16:55.611525+00:00",
-      "freshnessTier": "reference"
-    },
-    {
       "title": "“不戴头盔就断电，可头盔又脏又破？”乐至共享电单车新规引发关注，交警回应：督促企业及时清洗，强化监管考核丨今日问政四川(952) - 四川新闻",
       "url": "https://sichuan.scol.com.cn/ggxw/202611/83355925.html",
       "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
@@ -275,12 +275,11 @@
       "freshnessTier": "reference"
     },
     {
-      "title": "尺寸难调节 异味太熏人 共享电单车头盔真闹心 - 中国新闻网",
-      "url": "https://www.chinanews.com/life/2026/11-10/10729444.shtml",
-      "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yWlI4NFpTSEJTYmcwc1VtcGlWc3hZS2xKa2ZLcmZOUnBHU1lXZzVJSFVoM0MtdGlmN3R3N3o5d2txNDN2NU9wTXd1blYzdk43Y1pBaFU0bV9jZnI2RmkwZmd0amg4Y1U?oc=5",
-      "publishedAt": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "discoveredAt": "2026-12-09T22:23:41.747626+00:00",
+      "title": "城市观察｜共享电单车头盔三难：识别失灵、尺寸难调、卫生欠佳 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rX0hHcEVHajRDS0x0RWZxTG1PR2RkSzJSYm5OVC0zVWdvMnh3LUcxVTV2bDExRHdveVlZR2dINjVPVllnQnJoUUNsS25RWFAyUENfb0t1X1I3T0NwYzVrTl9fMUlFTnZicUp5eEdkS1RnZw?oc=5",
+      "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "discoveredAt": "2026-12-11T04:20:07.887897+00:00",
       "freshnessTier": "reference"
     },
     {
