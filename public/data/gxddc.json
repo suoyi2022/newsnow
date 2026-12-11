@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T04:20:07.887897+00:00",
-  "lastCheckedAt": "2026-12-11T04:20:07.887897+00:00",
+  "generatedAt": "2026-12-11T21:21:41.125957+00:00",
+  "lastCheckedAt": "2026-12-11T21:21:41.125957+00:00",
   "keywords": [
     "共享单车",
     "共享电单车",
@@ -22,6 +22,33 @@
     "共享单车投诉"
   ],
   "items": [
+    {
+      "title": "共享单车服务规范新国标发布 对运营企业提出这些要求 - 新浪新闻_手机新浪网",
+      "url": "https://news.sina.cn/2026-09-15/detail-inirwfqh3769905.d.html",
+      "pubDate": "Fri, 11 Dec 2026 18:13:30 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQQ2FjUEJUZ1dEQ0x4dTROLS1KMHVZbkhkck1FMVRwZjlST3c5TUxCUHB6blNCYUR4OVpiemZ6X1pGdnVrMU9hQndwaDZ6VEpGYUxyUXhIUzZxRENJMFRXWXA5dzFBUm85TzlCWGQ5SHhpZ19DdDVIa2tJLXpPZ29hbVhiMFJkTmlZOFJETXFrLWEtV1Mzcmd6UDg4TngxNFlaWEtqalY0T3FFRFBJc0lORV8yRms1Ni0zdndfM0tfbl9iZUJzRkdrTjZmb1BJWU5NZFJNWVNHWGZvanppT1Z4Vm80RDFWd0hfc1NfQkFWV2pHdUxMZ0s2eTh2TTBPNDNwOEU0WVp5QVRXT1hjdVhUMElHc1FIVW04MnJKZ1RrdVF4NUM1a0hMX19ITU9BLU81ZnZzMnl6RnJpalBHR1NNcTZVZjFQcTMxN0Z6TFJtTUZ0Zmg5bG8yT3hBWkthOHp5QnM2OUxXVmxQMVpBOUJ6Q09HbDVxaE1keTkw?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 18:13:30 GMT",
+      "discoveredAt": "2026-12-11T21:21:41.125957+00:00",
+      "freshnessTier": "fresh"
+    },
+    {
+      "title": "总投资4300万！3000台氢能共享单车项目获批 - 世纪新能源网",
+      "url": "https://www.ne21.com/news/show-236505.html",
+      "pubDate": "Fri, 11 Dec 2026 14:51:22 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UR2FfRFFDTXdzZHZ5bGJCc1RlTllEbUZJdHNvVzRvNXg1SEZZOFRlUWUzUVNRVjlYbVM2XzVXQnlTWWlkMVVSSFBDZjlmSW54aDJJOQ?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 14:51:22 GMT",
+      "discoveredAt": "2026-12-11T21:21:41.125957+00:00",
+      "freshnessTier": "fresh"
+    },
+    {
+      "title": "流动车挂传法治 面对面讲文明，杭州开展共享单车专题普法 - Sohu",
+      "url": "https://m.sohu.com/a/1113556796_121627717?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "pubDate": "Fri, 11 Dec 2026 11:15:06 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHlqaWg1SzlyRDMwS01XTWhhNDdkZGZRTmVMLVJwLVhzYjdZellpMGxISjJJYzN5ZzJvM1JkSnRaN0k5UGpDdVVhNGRoekdrcVFhVjRmM3J6enBib1hVaFJHRE9fZU1XakVrNjZibmVrSWEtQ0V1OW12Zkd0Ry1pX29LS0Z4VE9zOFE3aw?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 11:15:06 GMT",
+      "discoveredAt": "2026-12-11T21:21:41.125957+00:00",
+      "freshnessTier": "fresh"
+    },
     {
       "title": "共享单车系统的移动建模和预测 - 中国石油大学（华东）",
       "url": "https://news.upc.edu.cn/xwwcs/info/1438/81429.htm",
@@ -50,22 +77,13 @@
       "freshnessTier": "recent"
     },
     {
-      "title": "共享单车服务规范新国标发布 对运营企业提出这些要求 - 新浪新闻_手机新浪网",
-      "url": "https://news.sina.cn/2026-09-15/detail-inirwfqh3769905.d.html",
-      "pubDate": "Tue, 08 Dec 2026 19:51:53 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMizwZBVV95cUxOS2xxS2RZUGFJYWtUa3d5cldiSUpjS0VkVEdXeFRuekdJQllwLVR1UnBtNG9OYWxhZzR2bzhjTFVWUTcxMXBQYVk3OWVhOUh0c09KYmg5cTVRalY5NU1RNm15dGhlOGdCWXRsbGdEQ0tONXJGM0EtQVV6YnZYaEpKa2ZwdkhMLVU1QTgzdmJMWXVqNy1hX2RTQ1pGUWZIMktjQVl4SG0yT3J6bG5CNDhsbDEzUFVYWXBvMVhIeTFQUkRSR0lDUTRHSUt0NU5VWTV5YjZzV0tseVlYLTQ4T2pPMENMMC1JTDR6NlRPc3o5QTlCNHVGNU5Id2dUcTUwZzdKeXlfcEtuUFlUdlRGUWI1V3pnRnNCWnc2bWdUZmpsVXlDeVl2Vm9XQXl4ME9wR1hzdWNDSTg0TVRpQmpuV2VhQ2RMT1lPWExXZ3dLd21UMmlNaG9oalpPcTVzSVplbXZwWU5mNEFlTXlmLVotTW5xTlB0MmtJaENRRlpuQUhVeC1VZUFfbDRWNTRURDVIZjl3SjFNSkQxUHNvRUdkQUN3cktuQTBEN1lJNkMyMUVaUDNLZUQ3QVowRUc2VGc1Q0EzVW9NY3RKUFRZY0FiZVdGYlVTb2duWmcwVEQ5YjFiRTRyM0lIcG9OVTN6VlctRlp4VlFjTmJxclFNaDVqQk1ScHViUWFUQ3prdUZxd2JHSGJKZmgyTlFRclZzSk91SXVQNXR4RnZ3NjZVU1lpZU80bVdjbWdZTzY3Q2Vnc2tXOVlZQ245ZnkzWU9BNTA1MjBiZllBbURyMmJTYWtoU21IcHdWZEE2VHc5WG9jYkFSaXROZDVvREhmanVXQzZ5UEtDOC1QckZ2YkdRbFRsVC13dllTMThpUGFYdTZCWFRzc0Fsc09pZmFtSk5hcUF3bzNydXVON3h4Y0FYUV9WV21NZ3llMHB0VkZibFpvTVNEcDVoc1FnVEYweWZvSU5KTHdxUlVaUk42aDdqdnRyNDVzMmM0SnJKdGtUMVFZMU12c2hNdU9TQmJrdXgwdGVDRzJ6WHF4U2RyT2F0MmdCU2YyaWhVSktvdE1TcU5TWENGRFQwUkd6T1JwZmIyS3NnQXI0Zk80bHBzM3hwT2RGTml3?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 19:51:53 GMT",
-      "discoveredAt": "2026-12-09T07:05:40.834866+00:00",
-      "freshnessTier": "recent"
-    },
-    {
       "title": "Z调查丨“双标”的共享单车禁停区 - 新蓝网",
       "url": "https://www.cztv.com/newsDetail/922028",
       "pubDate": "Tue, 08 Dec 2026 07:20:00 GMT",
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zbUQzSlFGSm1fSW9lc2h6Z1Z6WXc1RFNwWTY1Z281bi1ZZVFhOW5JMjg3R29PUFFxWXFERHlJREFaWDl4VkpFSkp0amFiem8?oc=5",
       "publishedAt": "Tue, 08 Dec 2026 07:20:00 GMT",
       "discoveredAt": "2026-12-08T10:50:13.620514+00:00",
-      "freshnessTier": "recent"
+      "freshnessTier": "reference"
     },
     {
       "title": "大学校园共享电单车起火，运营员：电池没问题，也排除人为 - ThePaper.cn",
@@ -74,7 +92,7 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wVUJhSTZsRVJQeGpaZHZlS2xZMG9QVVhkMzVuU0w5R0VITWdCSXZER3pvWUpwTXZRRDhObmwzNFc2ZDR6SUxOS1lKSEtzaVN1RV8tR0tKZXVodzF5ZjRvVw?oc=5",
       "publishedAt": "Tue, 08 Dec 2026 07:16:17 GMT",
       "discoveredAt": "2026-12-10T10:46:35.482782+00:00",
-      "freshnessTier": "recent"
+      "freshnessTier": "reference"
     },
     {
       "title": "蓝媒热评丨共享单车禁停区莫成“只禁用户区” - 新蓝网",
@@ -104,30 +122,12 @@
       "freshnessTier": "reference"
     },
     {
-      "title": "换电柜涂鸦呼吁骑手拒接两三元订单 - 茉莉花新闻网",
-      "url": "https://molihua.org/sm-604/",
-      "pubDate": "Sat, 05 Dec 2026 03:08:46 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5oRERZSUYtNzhpblJydVhOSGVkbktYN05tLU9LOEh4aHh3MURFLWl3bWstVVJycTkwR0FnN1ZBaWE?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 03:08:46 GMT",
-      "discoveredAt": "2026-12-10T10:46:35.482782+00:00",
-      "freshnessTier": "reference"
-    },
-    {
       "title": "违规共享电单车为何屡禁不止共享单车运维人员：“上有政策下有对策” 济南市城乡交通运输局：正在牵头出台共享电动车管理实施意见 - 腾讯新闻",
       "url": "https://news.qq.com/rain/a/20261204V0COOX00",
       "pubDate": "Fri, 04 Dec 2026 10:57:29 GMT",
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mNUFOQ0lRZ0FMcUlTTlhRaDVvWFp4VVdPa1NPWkc0UUJWM2Z6dWtNODhxZkYyS1ZQYXdGSm1UMzg4TUZ1NXZRcWZaQ00yaW1Nc3dLUmVn?oc=5",
       "publishedAt": "Fri, 04 Dec 2026 10:57:29 GMT",
       "discoveredAt": "2026-12-06T10:50:08.537020+00:00",
-      "freshnessTier": "reference"
-    },
-    {
-      "title": "乘坐一次仅需8毛钱！共享电动车在中南财大“火”了 - 湖北日报传媒集团",
-      "url": "https://news.hubeidaily.net/pc/c_6226138.html",
-      "pubDate": "Thu, 03 Dec 2026 09:49:31 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNdHhVMGhTeFdTWHB1Y2FGbEpmTm5PRWJUWnA1VEY0ejFpbURWbE1vMGZPbnRMc2Vpc0hlNmtCTld1Z3VuR2hINnMwc0FMUzM0cEY4ZWNmbFM?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 09:49:31 GMT",
-      "discoveredAt": "2026-12-04T05:31:51.711025+00:00",
       "freshnessTier": "reference"
     },
     {
@@ -149,12 +149,12 @@
       "freshnessTier": "reference"
     },
     {
-      "title": "女子扛共享单车爬“三峰”引争议，当事人：已将弃置路边车辆带回大觉寺 - 京报网",
-      "url": "https://xinwen.bjd.com.cn/content/s6b0ffd9ce4b0e42f8f03a1e1.html",
-      "pubDate": "Wed, 02 Dec 2026 11:14:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UZEszWEJnQnowc09fUldJUEs1LXlZNXgwbFBvM003M0VEODkzYzBRTlREa0FhSHFPc2wwNHZXRWEwWTJENzZpZTJVaTZ1SWQ4M0hTMmMwRWJpQ3hidVVuSll6WDlUSmdFUFB6dldOSEtkdw?oc=5",
-      "publishedAt": "Wed, 02 Dec 2026 11:14:00 GMT",
-      "discoveredAt": "2026-12-09T22:23:41.747626+00:00",
+      "title": "扛共享单车爬“三峰”引争议，当事人回应：已将弃置车辆取回 - 京报网",
+      "url": "https://xinwen.bjd.com.cn/content/s6b10177ce4b0e42f8f03a2b4.html",
+      "pubDate": "Wed, 02 Dec 2026 13:05:00 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzTWhGUjBOdzY5NlhwblFhdlNvNmE3bW5XUHQ0WDdmZmhTOW5xSUczZENxenR0MWhUd0ZvY19rdnMxV2t4Ry1LUVFoMFpIUzJYQVUwWThUSmtaWVlWaHRCNG03NnUtZ1FUSUxjUGhTY0JqQQ?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 13:05:00 GMT",
+      "discoveredAt": "2026-12-11T21:21:41.125957+00:00",
       "freshnessTier": "reference"
     },
     {
@@ -185,10 +185,9 @@
       "freshnessTier": "reference"
     },
     {
-      "title": "这处商场旁的换电柜站点焕然一新 升级为“换电示范站” - 上观新闻",
-      "url": "https://www.jfdaily.com/news/detail?id=1220783",
+      "title": "这处商场旁的换电柜站点焕然一新 升级为“换电示范站” - shobserver.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpbjItM1VCeDRzZTdLMkppQTZEb0pEckwzTW9yTTVqbEYwNW9HQ0ZpY1ZTNGxPSDFoYXZrcG9KUmNEMEtTY0dqUTdnNFp3djRPN1h6TGt3cWQ2bFRQenc?oc=5",
       "pubDate": "Thu, 26 Nov 2026 13:56:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vci1tWWoyY3ZxeHhCZ0NwUWVxcm5YY0M2YXlfWEx1LU9NZnVjM0tLYy1sLWFzeU5Zd083dXlFNWczSnNmWklfX1BzVFV3ZkJfRW9CWmJWNkF3dw?oc=5",
       "publishedAt": "Thu, 26 Nov 2026 13:56:00 GMT",
       "discoveredAt": "2026-12-08T22:19:47.391539+00:00",
       "freshnessTier": "reference"
@@ -200,6 +199,15 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sQlBiTnVqMGJDX1AwU0tGOFpHVzR5T1h0TXNCZ1dlZWR5bjhWZVc1NHVxNmljZk8zVXJBQ2VVeHBlYm5LNHdUaGpCUUdOMnVrMjQtS19VNnpTTGQzM3ZYX3ZaUG5TYlU?oc=5",
       "publishedAt": "Wed, 25 Nov 2026 07:28:49 GMT",
       "discoveredAt": "2026-12-10T10:46:35.482782+00:00",
+      "freshnessTier": "reference"
+    },
+    {
+      "title": "全国首部 重庆把共享单车和家门口的事写进法规里 - 央广网",
+      "url": "https://cq.cnr.cn/xwsd/20261124/t20261124_527881666.shtml",
+      "pubDate": "Tue, 24 Nov 2026 06:52:23 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2NGtlZ2JSZmRqbUhaaTVkSjdKYzFkd25jZHFucnNxbVFEMmROZU5oeGtrWEJtbFJxYXFYRUVSR2ZvRE50aUVuUHRUZ2NCY0FSNkZJemc3c3I5QW1ITlhIY0dpWUJJRFl4?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 06:52:23 GMT",
+      "discoveredAt": "2026-12-11T21:21:41.125957+00:00",
       "freshnessTier": "reference"
     },
     {
@@ -272,14 +280,6 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hbWRtaXhhWnQ3NW5HYlNNSEx6NE5VcmxpRGdaWjltSkI4TVlmNkxvdHZCX1NkNU9EaVFSOFpkR0tGeTFyZ21va2thbUpEMDN1Q0N6WXVfd1Z6Y2ZMS2JTZ1Jvdw?oc=5",
       "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
       "discoveredAt": "2026-12-05T03:35:55.233932+00:00",
-      "freshnessTier": "reference"
-    },
-    {
-      "title": "城市观察｜共享电单车头盔三难：识别失灵、尺寸难调、卫生欠佳 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rX0hHcEVHajRDS0x0RWZxTG1PR2RkSzJSYm5OVC0zVWdvMnh3LUcxVTV2bDExRHdveVlZR2dINjVPVllnQnJoUUNsS25RWFAyUENfb0t1X1I3T0NwYzVrTl9fMUlFTnZicUp5eEdkS1RnZw?oc=5",
-      "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "discoveredAt": "2026-12-11T04:20:07.887897+00:00",
       "freshnessTier": "reference"
     },
     {
