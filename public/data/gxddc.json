@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T02:54:02.323742+00:00",
-  "lastCheckedAt": "2027-01-02T02:54:02.323742+00:00",
+  "generatedAt": "2027-01-02T10:12:03.606645+00:00",
+  "lastCheckedAt": "2027-01-02T10:12:03.606645+00:00",
   "keywords": [
     "共享单车",
     "共享电单车",
@@ -56,7 +56,7 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDZWhJR0FqLUt5aE5YYkxKcGo2WE9rQTBUZHU4eGxmTVhTRlBmb25FRW5vc1FpY21ndkJHVU50UDd2cmZ0RDkxSkJ6ZWpja2hyREgxNVRjS1ZRNS03dUdURk53?oc=5",
       "publishedAt": "Wed, 30 Dec 2026 07:45:52 GMT",
       "discoveredAt": "2027-01-01T16:03:59.009014+00:00",
-      "freshnessTier": "recent"
+      "freshnessTier": "reference"
     },
     {
       "title": "深圳市交通运输局关于2026年第三季度深圳市互联网租赁自行车企业运营服务考核结果的公告 - 深圳市交通运输局",
@@ -82,24 +82,6 @@
       "pubDate": "Tue, 29 Dec 2026 07:26:00 GMT",
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZMXE1eFFTWWFXUUZsMDdodElBcGtVMUNVdEdGc0FSRF9zMVl2elREUUZjc1RucldOT212WVFOR3czQmZnTnlGY2pjckpCTkV6WmxENWM5Wnd6S1g5Y1RoTDBSdE1GdTFCdVZV?oc=5",
       "publishedAt": "Tue, 29 Dec 2026 07:26:00 GMT",
-      "discoveredAt": "2026-12-31T18:38:21.195168+00:00",
-      "freshnessTier": "reference"
-    },
-    {
-      "title": "共享电单车“添冬装” - 金山网",
-      "url": "https://www.jsw.com.cn/2026/1228/1978248.shtml",
-      "pubDate": "Sun, 27 Dec 2026 23:29:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iczZ4MFNYZDhUajdVMGdpX0M5eGVXVThNRWhCdDRvekV0a0NELVdla05fTmNDUGdPbi1JSHhpTnFqT2c0dkN3VEJxckZUN21VblRlVXJPeFRXQQ?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 23:29:00 GMT",
-      "discoveredAt": "2026-12-30T22:26:31.843513+00:00",
-      "freshnessTier": "reference"
-    },
-    {
-      "title": "白女今冬带火的富婆外套，穿它骑共享单车的打工人都哭了 - 36氪",
-      "url": "https://m.36kr.com/p/4131729192297984",
-      "pubDate": "Sun, 27 Dec 2026 18:36:00 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmaER5RDBLc1BOb05pSGQyU1cxSmZmenNpSjV2T05qajR3VlVnMlBxYmtMVjNuQmQ5Mm1lbzh5VExqeEozb2NlUlNYcHNSQQ?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 18:36:00 GMT",
       "discoveredAt": "2026-12-31T18:38:21.195168+00:00",
       "freshnessTier": "reference"
     },
@@ -266,6 +248,33 @@
       "freshnessTier": "reference"
     },
     {
+      "title": "换电柜涂鸦呼吁骑手拒接两三元订单 - 茉莉花新闻网",
+      "url": "https://molihua.org/sm-604/",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5oRERZSUYtNzhpblJydVhOSGVkbktYN05tLU9LOEh4aHh3MURFLWl3bWstVVJycTkwR0FnN1ZBaWE?oc=5",
+      "publishedAt": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2027-01-02T10:12:03.606645+00:00",
+      "freshnessTier": "reference"
+    },
+    {
+      "title": "乘坐一次仅需8毛钱！共享电动车在中南财大“火”了 - 湖北日报传媒集团",
+      "url": "https://news.hubeidaily.net/pc/c_6226138.html",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNdHhVMGhTeFdTWHB1Y2FGbEpmTm5PRWJUWnA1VEY0ejFpbURWbE1vMGZPbnRMc2Vpc0hlNmtCTld1Z3VuR2hINnMwc0FMUzM0cEY4ZWNmbFM?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2027-01-02T10:12:03.606645+00:00",
+      "freshnessTier": "reference"
+    },
+    {
+      "title": "两女子扛共享单车爬山，全程21公里，最后车丢半道…网友：调度小哥要骂街了 - xinmin.cn",
+      "url": "https://wap.xinmin.cn/content/32910074.html",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGN2lka2phSkNMV3QybkdhcElaZl9NZF9sSWw5RGxNYUp6QzB0ODFLN2pOanF0TWk3NHZCVzN0UE1CMEJFMzlsRHVvM21aeDQ5LVpZNVNR?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "discoveredAt": "2027-01-02T10:12:03.606645+00:00",
+      "freshnessTier": "reference"
+    },
+    {
       "title": "女子扛共享单车爬“三峰”引争议，当事人：已将弃置路边车辆带回大觉寺 - 京报网",
       "url": "https://xinwen.bjd.com.cn/content/s6b0ffd9ce4b0e42f8f03a1e1.html",
       "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
@@ -281,15 +290,6 @@
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aZ0RlVmkyczJsVnUtcGNEWG1TdlRZOF9yZFF0bnBKamwtS2FjOWp0Qmh4N1hhOHk5MVBCbzFRUF85ZmxhMnU2RkxXU3dYX0g0aEVZbndiVF95cTdYcmhuSllSb1FBWUoyTndoR3NlTjgxZw?oc=5",
       "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
       "discoveredAt": "2027-01-01T22:12:23.126720+00:00",
-      "freshnessTier": "reference"
-    },
-    {
-      "title": "《北京市互联网租赁自行车运营服务监督管理办法（试行）》相关问答 - 北京市人民政府门户网站",
-      "url": "https://www.beijing.gov.cn/zhengce/zcjd/zcwd/zlzxc/",
-      "pubDate": "Fri, 27 Nov 2026 03:45:21 GMT",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GeldKMTdZeEJRUGxobnVHSE5ranl1N256ajg4REF6MmsxR2lnVHp4dmF2Y2lhbC1pQ0luV0lETVJXN2pHdHVnOUF1bVNBMmFaaFp1dDFocXU0emltMzlXdw?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 03:45:21 GMT",
-      "discoveredAt": "2026-12-31T10:38:26.472401+00:00",
       "freshnessTier": "reference"
     }
   ]
